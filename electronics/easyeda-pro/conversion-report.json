@@ -1,0 +1,23 @@
+{
+  "converted": "2026-12-25",
+  "editor": "EasyEDA Pro 4.1.140",
+  "project": "Weather Station ESP32 - source conversion",
+  "sha256": "1b9db72ee09bd7aef513cfe2619ce658c3b6419a1673c7214b7878df2f55ae6f",
+  "archive_integrity": "passed",
+  "document_types": {
+    "FOOTPRINT": 38,
+    "SYMBOL": 21,
+    "DEVICE": 22,
+    "BOARD": 1,
+    "SCH": 1,
+    "SCH_PAGE": 1,
+    "PCB": 1,
+    "CONFIG": 1
+  },
+  "import_fatal_errors": 0,
+  "import_errors": 0,
+  "import_warnings": [
+    "It was found that the symbol(GND) had an empty or duplicate pin number. It has been automatically repaired or de-duplicated based on the pin name"
+  ],
+  "scope": "Native format conversion for editable source delivery; not an electrical or manufacturing validation."
+}

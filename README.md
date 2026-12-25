@@ -20,3 +20,5 @@ All monetary columns are in USD. The BOM contains 67 priced lines, including all
 ## Editable electronics source
 
 The five PCB designs include their native **EasyEDA Standard schematic and PCB JSON sources**. [Open the source-file index and import instructions](electronics/easyeda/README.md). Gerbers and PDF schematics are retained separately as manufacturing and viewing files.
+
+An [EasyEDA Pro `.epro2` compatibility export of the ESP32](electronics/easyeda-pro/README.md), including its conversion warning report, is also available.
