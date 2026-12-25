@@ -16,3 +16,7 @@ First of all we will CAD design the anemometer and the main body of the station,
 | Known subtotal including those shipping quotes | **$373.71** |
 
 All monetary columns are in USD. The BOM contains 67 priced lines, including all five PCB component lists, the previously missing solar connectors, the battery holder, and one connector spare to meet the shared minimum order. Pricing notes, supplier links, historical quote dates and Spanish sourcing alternatives are included in [BOM.md](BOM.md). Assembly, remaining shipping, applicable taxes and unverified supplier minimums still need final quotes.
+
+## Editable electronics source
+
+The five PCB designs include their native **EasyEDA Standard schematic and PCB JSON sources**. [Open the source-file index and import instructions](electronics/easyeda/README.md). Gerbers and PDF schematics are retained separately as manufacturing and viewing files.

@@ -1,0 +1,86 @@
+{
+  "editor": "EasyEDA Standard 6.5.61",
+  "exported": "2026-12-24",
+  "files": [
+    {
+      "project": "ESP32",
+      "file": "electronics/easyeda/ESP32/schematic.json",
+      "kind": "schematic",
+      "source_export_filename": "SCH_ESP32_2026-12-24.json",
+      "sha256": "4d87ac47651314e32502a4936d42d3afb012923e76b655ea364514baca947ef1",
+      "shape_count": 511
+    },
+    {
+      "project": "ESP32",
+      "file": "electronics/easyeda/ESP32/pcb.json",
+      "kind": "pcb",
+      "source_export_filename": "PCB_PCB_ESP32_2026-12-24.json",
+      "sha256": "ac83fab5b938ef43fb208b980c229bb250838e738cc8bd0ce07d5265e5217123",
+      "shape_count": 1178
+    },
+    {
+      "project": "BME280",
+      "file": "electronics/easyeda/BME280/schematic.json",
+      "kind": "schematic",
+      "source_export_filename": "SCH_bme-280_2026-12-24.json",
+      "sha256": "0c2d4a37ee8de7dca73c73840ba880229e859bfde669b220be025c2e57b43bca",
+      "shape_count": 34
+    },
+    {
+      "project": "BME280",
+      "file": "electronics/easyeda/BME280/pcb.json",
+      "kind": "pcb",
+      "source_export_filename": "PCB_PCB_bme-280_2026-12-24.json",
+      "sha256": "2386939e3398610745957d65d02ad098398c6d102ec881bab8701e0dffcbd1cf",
+      "shape_count": 48
+    },
+    {
+      "project": "Wind_Direction_AS5600",
+      "file": "electronics/easyeda/Wind_Direction_AS5600/schematic.json",
+      "kind": "schematic",
+      "source_export_filename": "SCH_Wind_Direction_AS5600_2026-12-24.json",
+      "sha256": "cb38ae55f710e7f592ac464472cd0879cc7e99f166a673ae91f855fbf5ac6f13",
+      "shape_count": 25
+    },
+    {
+      "project": "Wind_Direction_AS5600",
+      "file": "electronics/easyeda/Wind_Direction_AS5600/pcb.json",
+      "kind": "pcb",
+      "source_export_filename": "PCB_PCB_Wind_Direction_AS5600_2026-12-24.json",
+      "sha256": "2406794c5ab928ecc7d5f2a6eaf2032360394e15d0e0e9626e4a3aee56b7795d",
+      "shape_count": 31
+    },
+    {
+      "project": "Solar_21700",
+      "file": "electronics/easyeda/Solar_21700/schematic.json",
+      "kind": "schematic",
+      "source_export_filename": "SCH_Solar-21700_2026-12-24.json",
+      "sha256": "a41d3b7b7f5f12068a779df5b4820a127fcd447f42ca98e8048d51aeb47aad85",
+      "shape_count": 85
+    },
+    {
+      "project": "Solar_21700",
+      "file": "electronics/easyeda/Solar_21700/pcb.json",
+      "kind": "pcb",
+      "source_export_filename": "PCB_PCB_Solar-21700_2026-12-24.json",
+      "sha256": "2d72381a05ffa73deae60fb1ea32bd3af49e9bc8c8d13bc637408883a052c058",
+      "shape_count": 129
+    },
+    {
+      "project": "Rain_gauge",
+      "file": "electronics/easyeda/Rain_gauge/schematic.json",
+      "kind": "schematic",
+      "source_export_filename": "SCH_Rain-gauge_2026-12-24.json",
+      "sha256": "7e08b273df7928e69678f7b148113d0d1246859e5acc5dd237e3d6bff5c81cdb",
+      "shape_count": 16
+    },
+    {
+      "project": "Rain_gauge",
+      "file": "electronics/easyeda/Rain_gauge/pcb.json",
+      "kind": "pcb",
+      "source_export_filename": "PCB_PCB_Rain-gauge_2_2026-12-24.json",
+      "sha256": "12c1e11f5b94578609f287fe7341be6d3275623b34d897671e66eccd71cbbda4",
+      "shape_count": 22
+    }
+  ]
+}
